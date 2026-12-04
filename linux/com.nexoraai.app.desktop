@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Nexora AI
+GenericName=Nexora AI Client
+Comment=Nexora AI 桌面客户端（WebKit2GTK）
+Exec=nexora
+Icon=nexora
+Terminal=false
+Categories=Network;WebBrowser;Office;
+StartupNotify=true
+StartupWMClass=com.nexoraai.app
