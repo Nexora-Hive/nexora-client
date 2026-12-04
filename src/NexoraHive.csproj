@@ -1,0 +1,35 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <AssemblyName>NexoraHive</AssemblyName>
+    <RootNamespace>NexoraHive</RootNamespace>
+    <Version>8.0.0</Version>
+    <AssemblyVersion>8.0.0.0</AssemblyVersion>
+    <FileVersion>8.0.0.0</FileVersion>
+    <Product>Nexora</Product>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <SatelliteResourceLanguages>zh-Hans</SatelliteResourceLanguages>
+    <Platforms>AnyCPU</Platforms>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <SelfContained>true</SelfContained>
+    <PublishSingleFile>false</PublishSingleFile>
+  </PropertyGroup>
+
+  <!--
+    图标不随仓库分发。要用自己的图标：
+    1) 把 logo.ico 放到 assets\logo.ico，恢复 <ApplicationIcon>assets\logo.ico</ApplicationIcon>
+    2) 把 logo.png 放到 assets\logo.png，恢复下面的 EmbeddedResource
+    MainForm 在找不到嵌入资源时会自动跳过登录页 Logo，不影响运行。
+  -->
+  <ItemGroup Condition="Exists('assets\logo.png')">
+    <EmbeddedResource Include="assets\logo.png" />
+  </ItemGroup>
+
+</Project>
+
+

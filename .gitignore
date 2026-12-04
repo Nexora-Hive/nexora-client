@@ -1,0 +1,33 @@
+# 构建产物
+bin/
+obj/
+publish/
+publish_*/
+*.exe
+*.pdb
+*.dll
+*.zip
+
+# 用户与密钥，绝不入库
+keys/
+*.pfx
+*.pem
+*.cer
+*.key
+pfx-password.txt
+provider.json
+session.dat
+
+# IDE
+.vs/
+.idea/
+*.user
+*.suo
+
+# 系统
+Thumbs.db
+.DS_Store
+
+# 本地临时
+*.log
+_*.log
