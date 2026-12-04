@@ -2,6 +2,8 @@
 
 一个 Windows 桌面 AI 客户端。原生 WinForms，.NET 8，单进程，无 Electron、无内嵌浏览器。
 
+Linux 上另有一个独立的薄壳客户端（WebKit2GTK，没有 WebKit 时自动落到浏览器应用模式），源码在 `linux/`，不属本文件描述的构建链。
+
 默认连 Nexora 的托管服务；也可以在设置里换成自己的 API Key，直连 DeepSeek、豆包、Kimi、智谱、OpenAI、Gemini、Grok、Claude，或者填自己服务器的地址。
 
 **这个仓库是客户端。不含模型，不含服务端实现，也不代替任何模型服务商。**
@@ -33,6 +35,16 @@ dotnet publish src\NexoraHive.csproj -c Release -r win-x64 --self-contained true
 产物在 `publish\`。程序不写注册表，不装服务，不建计划任务，卸载就是删目录。
 
 仓库里没有放图标文件。要换图标：把 `logo.ico` 与 `logo.png` 放进 `src\assets\`，然后在 `NexoraHive.csproj` 里恢复 `<ApplicationIcon>assets\logo.ico</ApplicationIcon>`。`logo.png` 的嵌入资源已经是条件包含，文件在就会自动带上。没有图标也能正常编译运行，登录页只是不显示 Logo。
+
+### Linux
+
+```
+cd linux
+./install.sh --user       # 自动识别 apt/dnf/pacman/zypper/apk 等 9 种包管理器
+./run.sh --check          # 环境体检：发行版、WebKit、兜底浏览器
+```
+
+不需要 pip，也不需要先装 WebKit：探测不到 `WebKit2 4.1 / 4.0` 时会自动用 Chrome/Chromium/Edge 的应用窗口。详见 `linux/README.md`。
 
 ## 换掉默认端点
 
@@ -79,6 +91,11 @@ src/
   UpdateService.cs    更新检查与下载
   UpdateForm.cs       更新提示窗口
   assets/             图标
+linux/
+  nexora.py           WebKit2GTK 薄壳 + 浏览器兜底
+  install.sh          安装/卸载，9 种包管理器
+  run.sh              不安装直接运行
+  README.md           发行版依赖对照表
 ```
 
 ## 协议
