@@ -1,0 +1,402 @@
+[
+  {
+    "id": "nexora-chat",
+    "object": "model",
+    "created": 1797136000,
+    "owned_by": "nexora-public",
+    "route": "free-ai-2",
+    "upstream_model": "free-ai",
+    "available": true,
+    "description": "Nexora 公共聚合线路"
+  },
+  {
+    "id": "deepseek-v3",
+    "object": "model",
+    "created": 1797136000,
+    "owned_by": "nexora-public",
+    "route": "free-ai-3",
+    "upstream_model": "free-ai",
+    "available": true,
+    "description": "Nexora 公共聚合线路"
+  },
+  {
+    "id": "deepseek-r1",
+    "object": "model",
+    "created": 1797136000,
+    "owned_by": "nexora-public",
+    "route": "free-ai-4",
+    "upstream_model": "free-ai",
+    "available": true,
+    "description": "Nexora 公共聚合线路"
+  },
+  {
+    "id": "deepseek-v3.2",
+    "object": "model",
+    "created": 1797136000,
+    "owned_by": "nexora-public",
+    "route": "pollinations",
+    "upstream_model": "openai-fast",
+    "available": true,
+    "description": "Nexora 公共聚合线路"
+  },
+  {
+    "id": "deepseek-coder-v2",
+    "object": "model",
+    "created": 1797136000,
+    "owned_by": "nexora-public",
+    "route": "free-ai-2",
+    "upstream_model": "free-ai",
+    "available": true,
+    "description": "Nexora 公共聚合线路"
+  },
+  {
+    "id": "qwen3-max",
+    "object": "model",
+    "created": 1797136000,
+    "owned_by": "nexora-public",
+    "route": "free-ai-3",
+    "upstream_model": "free-ai",
+    "available": true,
+    "description": "Nexora 公共聚合线路"
+  },
+  {
+    "id": "qwen3-235b-a22b",
+    "object": "model",
+    "created": 1797136000,
+    "owned_by": "nexora-public",
+    "route": "free-ai-4",
+    "upstream_model": "free-ai",
+    "available": true,
+    "description": "Nexora 公共聚合线路"
+  },
+  {
+    "id": "qwen2.5-72b-instruct",
+    "object": "model",
+    "created": 1797136000,
+    "owned_by": "nexora-public",
+    "route": "pollinations",
+    "upstream_model": "openai-fast",
+    "available": true,
+    "description": "Nexora 公共聚合线路"
+  },
+  {
+    "id": "qwen2.5-coder-32b",
+    "object": "model",
+    "created": 1797136000,
+    "owned_by": "nexora-public",
+    "route": "free-ai-2",
+    "upstream_model": "free-ai",
+    "available": true,
+    "description": "Nexora 公共聚合线路"
+  },
+  {
+    "id": "qwen3-coder-plus",
+    "object": "model",
+    "created": 1797136000,
+    "owned_by": "nexora-public",
+    "route": "free-ai-3",
+    "upstream_model": "free-ai",
+    "available": true,
+    "description": "Nexora 公共聚合线路"
+  },
+  {
+    "id": "llama-3.3-70b",
+    "object": "model",
+    "created": 1797136000,
+    "owned_by": "nexora-public",
+    "route": "free-ai-4",
+    "upstream_model": "free-ai",
+    "available": true,
+    "description": "Nexora 公共聚合线路"
+  },
+  {
+    "id": "llama-3.1-405b",
+    "object": "model",
+    "created": 1797136000,
+    "owned_by": "nexora-public",
+    "route": "pollinations",
+    "upstream_model": "openai-fast",
+    "available": true,
+    "description": "Nexora 公共聚合线路"
+  },
+  {
+    "id": "llama-4-scout",
+    "object": "model",
+    "created": 1797136000,
+    "owned_by": "nexora-public",
+    "route": "free-ai-2",
+    "upstream_model": "free-ai",
+    "available": true,
+    "description": "Nexora 公共聚合线路"
+  },
+  {
+    "id": "llama-4-maverick",
+    "object": "model",
+    "created": 1797136000,
+    "owned_by": "nexora-public",
+    "route": "free-ai-3",
+    "upstream_model": "free-ai",
+    "available": true,
+    "description": "Nexora 公共聚合线路"
+  },
+  {
+    "id": "llama-3.1-8b",
+    "object": "model",
+    "created": 1797136000,
+    "owned_by": "nexora-public",
+    "route": "free-ai-4",
+    "upstream_model": "free-ai",
+    "available": true,
+    "description": "Nexora 公共聚合线路"
+  },
+  {
+    "id": "mistral-large",
+    "object": "model",
+    "created": 1797136000,
+    "owned_by": "nexora-public",
+    "route": "pollinations",
+    "upstream_model": "openai-fast",
+    "available": true,
+    "description": "Nexora 公共聚合线路"
+  },
+  {
+    "id": "mistral-small",
+    "object": "model",
+    "created": 1797136000,
+    "owned_by": "nexora-public",
+    "route": "free-ai-2",
+    "upstream_model": "free-ai",
+    "available": true,
+    "description": "Nexora 公共聚合线路"
+  },
+  {
+    "id": "mixtral-8x22b",
+    "object": "model",
+    "created": 1797136000,
+    "owned_by": "nexora-public",
+    "route": "free-ai-3",
+    "upstream_model": "free-ai",
+    "available": true,
+    "description": "Nexora 公共聚合线路"
+  },
+  {
+    "id": "codestral",
+    "object": "model",
+    "created": 1797136000,
+    "owned_by": "nexora-public",
+    "route": "free-ai-4",
+    "upstream_model": "free-ai",
+    "available": true,
+    "description": "Nexora 公共聚合线路"
+  },
+  {
+    "id": "gemini-2.5-pro",
+    "object": "model",
+    "created": 1797136000,
+    "owned_by": "nexora-public",
+    "route": "pollinations",
+    "upstream_model": "openai-fast",
+    "available": true,
+    "description": "Nexora 公共聚合线路"
+  },
+  {
+    "id": "gemini-2.5-flash",
+    "object": "model",
+    "created": 1797136000,
+    "owned_by": "nexora-public",
+    "route": "free-ai-2",
+    "upstream_model": "free-ai",
+    "available": true,
+    "description": "Nexora 公共聚合线路"
+  },
+  {
+    "id": "gemini-2.0-flash",
+    "object": "model",
+    "created": 1797136000,
+    "owned_by": "nexora-public",
+    "route": "free-ai-3",
+    "upstream_model": "free-ai",
+    "available": true,
+    "description": "Nexora 公共聚合线路"
+  },
+  {
+    "id": "gpt-4o",
+    "object": "model",
+    "created": 1797136000,
+    "owned_by": "nexora-public",
+    "route": "free-ai-4",
+    "upstream_model": "free-ai",
+    "available": true,
+    "description": "Nexora 公共聚合线路"
+  },
+  {
+    "id": "gpt-4o-mini",
+    "object": "model",
+    "created": 1797136000,
+    "owned_by": "nexora-public",
+    "route": "pollinations",
+    "upstream_model": "openai-fast",
+    "available": true,
+    "description": "Nexora 公共聚合线路"
+  },
+  {
+    "id": "gpt-4.1",
+    "object": "model",
+    "created": 1797136000,
+    "owned_by": "nexora-public",
+    "route": "free-ai-2",
+    "upstream_model": "free-ai",
+    "available": true,
+    "description": "Nexora 公共聚合线路"
+  },
+  {
+    "id": "gpt-4.1-mini",
+    "object": "model",
+    "created": 1797136000,
+    "owned_by": "nexora-public",
+    "route": "free-ai-3",
+    "upstream_model": "free-ai",
+    "available": true,
+    "description": "Nexora 公共聚合线路"
+  },
+  {
+    "id": "o3-mini",
+    "object": "model",
+    "created": 1797136000,
+    "owned_by": "nexora-public",
+    "route": "free-ai-4",
+    "upstream_model": "free-ai",
+    "available": true,
+    "description": "Nexora 公共聚合线路"
+  },
+  {
+    "id": "o4-mini",
+    "object": "model",
+    "created": 1797136000,
+    "owned_by": "nexora-public",
+    "route": "pollinations",
+    "upstream_model": "openai-fast",
+    "available": true,
+    "description": "Nexora 公共聚合线路"
+  },
+  {
+    "id": "claude-3.7-sonnet",
+    "object": "model",
+    "created": 1797136000,
+    "owned_by": "nexora-public",
+    "route": "free-ai-2",
+    "upstream_model": "free-ai",
+    "available": true,
+    "description": "Nexora 公共聚合线路"
+  },
+  {
+    "id": "claude-3.5-haiku",
+    "object": "model",
+    "created": 1797136000,
+    "owned_by": "nexora-public",
+    "route": "free-ai-3",
+    "upstream_model": "free-ai",
+    "available": true,
+    "description": "Nexora 公共聚合线路"
+  },
+  {
+    "id": "grok-3",
+    "object": "model",
+    "created": 1797136000,
+    "owned_by": "nexora-public",
+    "route": "free-ai-4",
+    "upstream_model": "free-ai",
+    "available": true,
+    "description": "Nexora 公共聚合线路"
+  },
+  {
+    "id": "grok-4",
+    "object": "model",
+    "created": 1797136000,
+    "owned_by": "nexora-public",
+    "route": "pollinations",
+    "upstream_model": "openai-fast",
+    "available": true,
+    "description": "Nexora 公共聚合线路"
+  },
+  {
+    "id": "glm-4.6",
+    "object": "model",
+    "created": 1797136000,
+    "owned_by": "nexora-public",
+    "route": "free-ai-2",
+    "upstream_model": "free-ai",
+    "available": true,
+    "description": "Nexora 公共聚合线路"
+  },
+  {
+    "id": "glm-4.5-air",
+    "object": "model",
+    "created": 1797136000,
+    "owned_by": "nexora-public",
+    "route": "free-ai-3",
+    "upstream_model": "free-ai",
+    "available": true,
+    "description": "Nexora 公共聚合线路"
+  },
+  {
+    "id": "kimi-k2",
+    "object": "model",
+    "created": 1797136000,
+    "owned_by": "nexora-public",
+    "route": "free-ai-4",
+    "upstream_model": "free-ai",
+    "available": true,
+    "description": "Nexora 公共聚合线路"
+  },
+  {
+    "id": "moonshot-v1-128k",
+    "object": "model",
+    "created": 1797136000,
+    "owned_by": "nexora-public",
+    "route": "pollinations",
+    "upstream_model": "openai-fast",
+    "available": true,
+    "description": "Nexora 公共聚合线路"
+  },
+  {
+    "id": "yi-lightning",
+    "object": "model",
+    "created": 1797136000,
+    "owned_by": "nexora-public",
+    "route": "free-ai-2",
+    "upstream_model": "free-ai",
+    "available": true,
+    "description": "Nexora 公共聚合线路"
+  },
+  {
+    "id": "ernie-4.5",
+    "object": "model",
+    "created": 1797136000,
+    "owned_by": "nexora-public",
+    "route": "free-ai-3",
+    "upstream_model": "free-ai",
+    "available": true,
+    "description": "Nexora 公共聚合线路"
+  },
+  {
+    "id": "doubao-1.5-pro",
+    "object": "model",
+    "created": 1797136000,
+    "owned_by": "nexora-public",
+    "route": "free-ai-4",
+    "upstream_model": "free-ai",
+    "available": true,
+    "description": "Nexora 公共聚合线路"
+  },
+  {
+    "id": "hunyuan-large",
+    "object": "model",
+    "created": 1797136000,
+    "owned_by": "nexora-public",
+    "route": "pollinations",
+    "upstream_model": "openai-fast",
+    "available": true,
+    "description": "Nexora 公共聚合线路"
+  }
+]
