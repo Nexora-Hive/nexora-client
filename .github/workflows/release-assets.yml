@@ -1,10 +1,6 @@
-name: Publish Nexora Hub Windows asset
+name: Republish Nexora Hub Windows asset
 
 on:
-  push:
-    branches: [main]
-    paths:
-      - '.github/workflows/release-assets.yml'
   workflow_dispatch:
 
 permissions:
@@ -14,15 +10,15 @@ jobs:
   release:
     runs-on: ubuntu-latest
     steps:
-      - name: Download temporary package
+      - name: Download published installer
         shell: bash
         run: |
           set -euo pipefail
-          curl -fL --retry 3 --retry-delay 5 -o hub.zip https://litter.catbox.moe/2k7pnh.zip
-          unzip -o hub.zip
+          curl -fL --retry 3 --retry-delay 5 -o NexoraHub-Setup-8.2.0-stage3-rc3-b2026121301.exe \
+            https://github.com/Nexora-Hive/nexora-client/releases/download/v8.2.0-stage3-rc3-b2026121301/NexoraHub-Setup-8.2.0-stage3-rc3-b2026121301.exe
           ls -lh
 
-      - name: Publish Windows installer
+      - name: Republish
         uses: softprops/action-gh-release@v2
         with:
           tag_name: v8.2.0-stage3-rc3-b2026121301
@@ -30,6 +26,7 @@ jobs:
           prerelease: true
           generate_release_notes: false
           fail_on_unmatched_files: true
+          overwrite_files: true
           files: NexoraHub-Setup-8.2.0-stage3-rc3-b2026121301.exe
           body: |
             Nexora Hub 8.2.0 Stage 3 RC3（Build 2026121301）全平台发布包。
