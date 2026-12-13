@@ -1,0 +1,49 @@
+name: Publish Nexora Hub release assets
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/release-assets.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download build artifacts from origin
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p dist
+          base="https://nexora-ai.top/downloads"
+          files=(
+            "NexoraHub-Setup-8.2.0-stage3-rc3-b2026121301.exe"
+            "NexoraHub-win-x64-8.2.0-stage3-rc3-b2026121301.zip"
+            "NexoraHub-Android-8.2.0-stage3-rc3-b2026121301.apk"
+            "NexoraHub-HarmonyOS-8.2.0-stage3-rc3-b2026121301.hap"
+            "NexoraHub-HarmonyOS4-8.2.0-stage3-rc3-b2026121301.apk"
+            "NexoraHub-Linux-8.2.0-stage3-rc3-b2026121301.tar.gz"
+          )
+          for f in "${files[@]}"; do
+            echo "Downloading $f"
+            curl -fL --retry 3 --retry-delay 5 --connect-timeout 30 -o "dist/$f" "$base/$f"
+          done
+          sha256sum dist/* > dist/SHA256SUMS.txt
+          ls -lh dist
+
+      - name: Publish GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v8.2.0-stage3-rc3-b2026121301
+          name: Nexora Hub 8.2.0 · Stage 3 RC3 · Build 2026121301
+          prerelease: true
+          generate_release_notes: false
+          body: |
+            Nexora Hub 8.2.0 Stage 3 RC3（Build 2026121301）全平台发布包。
+
+            Windows 安装版支持从中心服务器静默更新；Android / HarmonyOS 使用新的发布签名证书，旧版用户需卸载重装。
+          files: dist/*
