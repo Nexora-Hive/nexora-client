@@ -1,0 +1,23 @@
+{
+  "name": "nexora-hub",
+  "productName": "Nexora Hub",
+  "version": "8.2.0-stage3.rc3+2026121301",
+  "description": "Nexora Hub - a focused desktop client for the Nexora private inference service",
+  "main": "src/main/main.js",
+  "author": "Nexora",
+  "license": "UNLICENSED",
+  "private": true,
+  "nexora": {
+    "stage": "Stage 3 RC3",
+    "build": "2026121301",
+    "channel": "rc"
+  },
+  "scripts": {
+    "start": "electron .",
+    "pack": "electron-packager . \"Nexora Hub\" --platform=win32 --arch=x64 --out=dist --overwrite --asar --icon=assets/icon.ico --app-copyright=\"Nexora\" --win32metadata.CompanyName=\"Nexora\" --win32metadata.ProductName=\"Nexora Hub\" --win32metadata.FileDescription=\"Nexora Hub\""
+  },
+  "devDependencies": {
+    "electron": "38.2.0",
+    "@electron/packager": "20.3.1"
+  }
+}

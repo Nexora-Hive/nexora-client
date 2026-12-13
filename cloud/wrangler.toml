@@ -1,0 +1,22 @@
+name = "nexora-hub-api"
+main = "src/index.js"
+compatibility_date = "2026-12-13"
+account_id = "59f55c07d5c09d45d01b3102b1c19618"
+workers_dev = false
+
+routes = [
+  { pattern = "api.nexora-ai.top", custom_domain = true, zone_name = "nexora-ai.top" },
+  { pattern = "nexora-ai.top/*", zone_name = "nexora-ai.top" },
+  { pattern = "www.nexora-ai.top/*", zone_name = "nexora-ai.top" }
+]
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+run_worker_first = ["/v1/*", "/api/*", "/downloads/*", "/app"]
+
+[vars]
+PUBLIC_API_KEY = "nexora-local-2026"
+
+[ai]
+binding = "AI"
