@@ -1,0 +1,52 @@
+name: Export Electron Source
+
+on:
+  push:
+    paths:
+      - '.github/workflows/export-electron-source.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Install 7z
+        run: sudo apt-get update && sudo apt-get install -y p7zip-full
+
+      - name: Download installer through Cloudflare
+        run: |
+          curl -L --fail --retry 3 --retry-delay 2 \
+            -o setup.exe \
+            "https://nexora-ai.top/downloads/NexoraHub-Setup-8.2.0-stage3-rc3-b2026121301.exe"
+          ls -lh setup.exe
+
+      - name: Extract installer
+        run: |
+          7z x setup.exe -oinstaller -y
+          find installer -name app.asar -print
+
+      - name: Extract app.asar
+        run: |
+          npx --yes asar extract installer/resources/app.asar electron
+          rm -rf electron/node_modules
+          find electron -maxdepth 3 -type f | sort | sed -n '1,80p'
+
+      - name: Commit exported source
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add electron
+          if git diff --cached --quiet; then
+            echo "No source changes"
+            exit 0
+          fi
+          git commit -m "Export Electron source from 8.2.0 installer"
+          git push
